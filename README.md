@@ -4,6 +4,25 @@ This project is a Python-based interactive **OpenCV application** that demonstra
 It uses an **object-oriented architecture** where each "mode" represents a different image-processing function.
 
 ---
+---
+
+## 📥 Installation
+
+Clone the repository from GitHub:
+
+
+### Step 1: Clone repo
+git clone https://github.com/Samir4456/Computer-Vision--A1.git
+cd Computer-Vision--A1
+
+### Step 2: Sync dependencies with uv
+uv sync
+
+### Step 3: Run the application
+uv run python app.py
+
+
+
 
 ## 🚀 Features / Modes
 
